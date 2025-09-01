@@ -1,0 +1,126 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Class
+LEGEND_COLORS	#697bc5	#5e9742	#6641c0	#7bdc57	#c954c9	#4d4040	#4d2b62	#73d6ac	#d6493d	#75adbe	#c54883	#526339	#caca9b	#7b332e	#cfcf49	#c89dc8	#c58738	#c78980
+LEGEND_LABELS	Acidimicrobiia	Acidobacteriae	Actinomycetia	Alphaproteobacteria	Armatimonadia	Bacteroidia	Chloroflexia	Eremiobacteria	Gammaproteobacteria	Gemmatimonadetes	Microgenomatia	Phycisphaerae	Planctomycetes	Saccharimonadia	Thermoleophilia	UBA6077	Vampirovibrionia	Verrucomicrobiae
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+LEGEND_TITLE	Class
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+NN05_Refined_41	#cfcf49	Thermoleophilia
+NN15_Refined_38	#7bdc57	Alphaproteobacteria
+NN15_Refined_59	#5e9742	Acidobacteriae
+NN15_Refined_75	#73d6ac	Eremiobacteria
+NN15_Refined_88	#6641c0	Actinomycetia
+NN20_Refined_49	#5e9742	Acidobacteriae
+NN20_Refined_51	#6641c0	Actinomycetia
+NN20_Refined_90	#6641c0	Actinomycetia
+NN50_Refined_11	#cfcf49	Thermoleophilia
+NN50_Refined_12	#d6493d	Gammaproteobacteria
+NN50_Refined_132	#73d6ac	Eremiobacteria
+NN50_Refined_14	#4d4040	Bacteroidia
+NN50_Refined_142	#d6493d	Gammaproteobacteria
+NN50_Refined_149	#c78980	Verrucomicrobiae
+NN50_Refined_150	#6641c0	Actinomycetia
+NN50_Refined_170	#d6493d	Gammaproteobacteria
+NN50_Refined_175	#cfcf49	Thermoleophilia
+NN50_Refined_182	#73d6ac	Eremiobacteria
+NN50_Refined_195	#6641c0	Actinomycetia
+NN50_Refined_20	#6641c0	Actinomycetia
+NN50_Refined_201	#7bdc57	Alphaproteobacteria
+NN50_Refined_206	#6641c0	Actinomycetia
+NN50_Refined_21	#c54883	Microgenomatia
+NN50_Refined_211	#c78980	Verrucomicrobiae
+NN50_Refined_212	#d6493d	Gammaproteobacteria
+NN50_Refined_226	#7b332e	Saccharimonadia
+NN50_Refined_229	#cfcf49	Thermoleophilia
+NN50_Refined_231	#6641c0	Actinomycetia
+NN50_Refined_237	#6641c0	Actinomycetia
+NN50_Refined_244	#c58738	Vampirovibrionia
+NN50_Refined_26	#cfcf49	Thermoleophilia
+NN50_Refined_32	#6641c0	Actinomycetia
+NN50_Refined_37	#7b332e	Saccharimonadia
+NN50_Refined_51	#526339	Phycisphaerae
+NN50_Refined_62	#cfcf49	Thermoleophilia
+NN50_Refined_68	#6641c0	Actinomycetia
+NN50_Refined_73	#6641c0	Actinomycetia
+NN50_Refined_8	#6641c0	Actinomycetia
+NN50_Refined_95	#d6493d	Gammaproteobacteria
+NN50_Refined_99	#7bdc57	Alphaproteobacteria
+YN00_Refined_153	#caca9b	Planctomycetes
+YN10_Refined_109	#73d6ac	Eremiobacteria
+YN10_Refined_22	#d6493d	Gammaproteobacteria
+YN15_Refined_23	#6641c0	Actinomycetia
+YN15_Refined_82	#6641c0	Actinomycetia
+YN20_Refined_101	#6641c0	Actinomycetia
+YN20_Refined_103	#6641c0	Actinomycetia
+YN20_Refined_11	#d6493d	Gammaproteobacteria
+YN20_Refined_18	#6641c0	Actinomycetia
+YN50_Refined_112	#cfcf49	Thermoleophilia
+YN50_Refined_114	#6641c0	Actinomycetia
+YN50_Refined_129	#7bdc57	Alphaproteobacteria
+YN50_Refined_134	#697bc5	Acidimicrobiia
+YN50_Refined_136	#7b332e	Saccharimonadia
+YN50_Refined_137	#5e9742	Acidobacteriae
+YN50_Refined_139	#7bdc57	Alphaproteobacteria
+YN50_Refined_141	#d6493d	Gammaproteobacteria
+YN50_Refined_142	#6641c0	Actinomycetia
+YN50_Refined_145	#697bc5	Acidimicrobiia
+YN50_Refined_147	#7b332e	Saccharimonadia
+YN50_Refined_152	#6641c0	Actinomycetia
+YN50_Refined_153	#cfcf49	Thermoleophilia
+YN50_Refined_154	#4d2b62	Chloroflexia
+YN50_Refined_156	#6641c0	Actinomycetia
+YN50_Refined_164	#5e9742	Acidobacteriae
+YN50_Refined_168	#cfcf49	Thermoleophilia
+YN50_Refined_169	#5e9742	Acidobacteriae
+YN50_Refined_17	#6641c0	Actinomycetia
+YN50_Refined_181	#d6493d	Gammaproteobacteria
+YN50_Refined_187	#6641c0	Actinomycetia
+YN50_Refined_189	#6641c0	Actinomycetia
+YN50_Refined_201	#6641c0	Actinomycetia
+YN50_Refined_203	#7b332e	Saccharimonadia
+YN50_Refined_206	#5e9742	Acidobacteriae
+YN50_Refined_213	#c89dc8	UBA6077
+YN50_Refined_215	#75adbe	Gemmatimonadetes
+YN50_Refined_218	#d6493d	Gammaproteobacteria
+YN50_Refined_223	#5e9742	Acidobacteriae
+YN50_Refined_224	#d6493d	Gammaproteobacteria
+YN50_Refined_23	#697bc5	Acidimicrobiia
+YN50_Refined_230	#697bc5	Acidimicrobiia
+YN50_Refined_237	#7bdc57	Alphaproteobacteria
+YN50_Refined_238	#7b332e	Saccharimonadia
+YN50_Refined_239	#6641c0	Actinomycetia
+YN50_Refined_24	#73d6ac	Eremiobacteria
+YN50_Refined_243	#6641c0	Actinomycetia
+YN50_Refined_244	#7bdc57	Alphaproteobacteria
+YN50_Refined_246	#6641c0	Actinomycetia
+YN50_Refined_25	#d6493d	Gammaproteobacteria
+YN50_Refined_256	#6641c0	Actinomycetia
+YN50_Refined_26	#caca9b	Planctomycetes
+YN50_Refined_263	#4d4040	Bacteroidia
+YN50_Refined_266	#d6493d	Gammaproteobacteria
+YN50_Refined_268	#73d6ac	Eremiobacteria
+YN50_Refined_271	#5e9742	Acidobacteriae
+YN50_Refined_272	#5e9742	Acidobacteriae
+YN50_Refined_280	#6641c0	Actinomycetia
+YN50_Refined_285	#6641c0	Actinomycetia
+YN50_Refined_29	#d6493d	Gammaproteobacteria
+YN50_Refined_291	#d6493d	Gammaproteobacteria
+YN50_Refined_296	#73d6ac	Eremiobacteria
+YN50_Refined_304	#4d4040	Bacteroidia
+YN50_Refined_306	#6641c0	Actinomycetia
+YN50_Refined_309	#7bdc57	Alphaproteobacteria
+YN50_Refined_313	#6641c0	Actinomycetia
+YN50_Refined_35	#7bdc57	Alphaproteobacteria
+YN50_Refined_39	#697bc5	Acidimicrobiia
+YN50_Refined_42	#5e9742	Acidobacteriae
+YN50_Refined_62	#c954c9	Armatimonadia
+YN50_Refined_75	#7b332e	Saccharimonadia
+YN50_Refined_76	#697bc5	Acidimicrobiia
+YN50_Refined_77	#6641c0	Actinomycetia
+YN50_Refined_87	#6641c0	Actinomycetia
+YN50_Refined_88	#5e9742	Acidobacteriae

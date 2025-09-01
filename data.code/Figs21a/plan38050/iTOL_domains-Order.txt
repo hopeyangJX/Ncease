@@ -1,0 +1,130 @@
+DATASET_DOMAINS
+SEPARATOR TAB
+BACKBONE_COLOR	#FFFFFF
+BACKBONE_HEIGHT	0
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Order
+HEIGHT_FACTOR	1
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#a6cee3	#1f78b4	#b2df8a	#33a02c
+LEGEND_LABELS	Acetobacterales	Acidimicrobiales	Acidobacteriales	Acidothermales	Actinomycetales	Armatimonadales	ATCC43930	Baltobacterales	Bryobacterales	Burkholderiales	Caulobacterales	Chitinophagales	DSM-16500	Gaiellales	Gemmatimonadales	Levybacterales	Micropepsales	Mycobacteriales	Obscuribacterales	Opitutales	Pirellulales	Propionibacteriales	Rhizobiales	Saccharimonadales	Solirubrobacterales	Sphingobacteriales	Sphingomonadales	Steroidobacterales	Streptomycetales	Thermomicrobiales	UBA1161	UBA4664	UBA6077	Xanthomonadales
+LEGEND_SHAPES	EL	EL	EL	EL	EL	EL	RE	RE	RE	RE	RE	RE	TL	TL	TL	TL	TL	TL	TR	TR	TR	TR	TR	TR	DI	DI	DI	DI	DI	DI	HH	HH	HH	HH
+LEGEND_TITLE	Order
+MARGIN	5
+SHOW_DOMAIN_LABELS	0
+WIDTH	25
+DATA
+NN05_Refined_41	10	TL|0|10|#1f78b4|Gaiellales
+NN15_Refined_38	10	TL|0|10|#fb9a99|Micropepsales
+NN15_Refined_59	10	EL|0|10|#b2df8a|Acidobacteriales
+NN15_Refined_75	10	RE|0|10|#1f78b4|Baltobacterales
+NN15_Refined_88	10	TR|0|10|#33a02c|Propionibacteriales
+NN20_Refined_49	10	EL|0|10|#b2df8a|Acidobacteriales
+NN20_Refined_51	10	TL|0|10|#e31a1c|Mycobacteriales
+NN20_Refined_90	10	TL|0|10|#e31a1c|Mycobacteriales
+NN50_Refined_11	10	DI|0|10|#a6cee3|Solirubrobacterales
+NN50_Refined_12	10	HH|0|10|#33a02c|Xanthomonadales
+NN50_Refined_132	10	RE|0|10|#1f78b4|Baltobacterales
+NN50_Refined_14	10	DI|0|10|#1f78b4|Sphingobacteriales
+NN50_Refined_142	10	RE|0|10|#33a02c|Burkholderiales
+NN50_Refined_149	10	TR|0|10|#1f78b4|Opitutales
+NN50_Refined_150	10	TR|0|10|#33a02c|Propionibacteriales
+NN50_Refined_170	10	DI|0|10|#33a02c|Steroidobacterales
+NN50_Refined_175	10	DI|0|10|#a6cee3|Solirubrobacterales
+NN50_Refined_182	10	RE|0|10|#1f78b4|Baltobacterales
+NN50_Refined_195	10	TL|0|10|#e31a1c|Mycobacteriales
+NN50_Refined_20	10	TL|0|10|#e31a1c|Mycobacteriales
+NN50_Refined_201	10	TL|0|10|#fb9a99|Micropepsales
+NN50_Refined_206	10	TL|0|10|#e31a1c|Mycobacteriales
+NN50_Refined_21	10	TL|0|10|#33a02c|Levybacterales
+NN50_Refined_211	10	TR|0|10|#1f78b4|Opitutales
+NN50_Refined_212	10	HH|0|10|#33a02c|Xanthomonadales
+NN50_Refined_226	10	TR|0|10|#e31a1c|Saccharimonadales
+NN50_Refined_229	10	DI|0|10|#a6cee3|Solirubrobacterales
+NN50_Refined_231	10	TR|0|10|#33a02c|Propionibacteriales
+NN50_Refined_237	10	TR|0|10|#33a02c|Propionibacteriales
+NN50_Refined_244	10	TR|0|10|#a6cee3|Obscuribacterales
+NN50_Refined_26	10	TL|0|10|#1f78b4|Gaiellales
+NN50_Refined_32	10	EL|0|10|#33a02c|Acidothermales
+NN50_Refined_37	10	HH|0|10|#1f78b4|UBA4664
+NN50_Refined_51	10	HH|0|10|#a6cee3|UBA1161
+NN50_Refined_62	10	DI|0|10|#a6cee3|Solirubrobacterales
+NN50_Refined_68	10	TL|0|10|#e31a1c|Mycobacteriales
+NN50_Refined_73	10	EL|0|10|#fb9a99|Actinomycetales
+NN50_Refined_8	10	TL|0|10|#e31a1c|Mycobacteriales
+NN50_Refined_95	10	RE|0|10|#33a02c|Burkholderiales
+NN50_Refined_99	10	DI|0|10|#b2df8a|Sphingomonadales
+YN00_Refined_153	10	TR|0|10|#b2df8a|Pirellulales
+YN10_Refined_109	10	RE|0|10|#1f78b4|Baltobacterales
+YN10_Refined_22	10	HH|0|10|#33a02c|Xanthomonadales
+YN15_Refined_23	10	TL|0|10|#e31a1c|Mycobacteriales
+YN15_Refined_82	10	DI|0|10|#fb9a99|Streptomycetales
+YN20_Refined_101	10	EL|0|10|#fb9a99|Actinomycetales
+YN20_Refined_103	10	EL|0|10|#fb9a99|Actinomycetales
+YN20_Refined_11	10	HH|0|10|#33a02c|Xanthomonadales
+YN20_Refined_18	10	EL|0|10|#fb9a99|Actinomycetales
+YN50_Refined_112	10	DI|0|10|#a6cee3|Solirubrobacterales
+YN50_Refined_114	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_129	10	TR|0|10|#fb9a99|Rhizobiales
+YN50_Refined_134	10	EL|0|10|#1f78b4|Acidimicrobiales
+YN50_Refined_136	10	TR|0|10|#e31a1c|Saccharimonadales
+YN50_Refined_137	10	EL|0|10|#b2df8a|Acidobacteriales
+YN50_Refined_139	10	TR|0|10|#fb9a99|Rhizobiales
+YN50_Refined_141	10	TL|0|10|#a6cee3|DSM-16500
+YN50_Refined_142	10	EL|0|10|#33a02c|Acidothermales
+YN50_Refined_145	10	EL|0|10|#1f78b4|Acidimicrobiales
+YN50_Refined_147	10	TR|0|10|#e31a1c|Saccharimonadales
+YN50_Refined_152	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_153	10	TL|0|10|#1f78b4|Gaiellales
+YN50_Refined_154	10	DI|0|10|#e31a1c|Thermomicrobiales
+YN50_Refined_156	10	EL|0|10|#fb9a99|Actinomycetales
+YN50_Refined_164	10	RE|0|10|#b2df8a|Bryobacterales
+YN50_Refined_168	10	DI|0|10|#a6cee3|Solirubrobacterales
+YN50_Refined_169	10	EL|0|10|#b2df8a|Acidobacteriales
+YN50_Refined_17	10	EL|0|10|#fb9a99|Actinomycetales
+YN50_Refined_181	10	HH|0|10|#33a02c|Xanthomonadales
+YN50_Refined_187	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_189	10	EL|0|10|#33a02c|Acidothermales
+YN50_Refined_201	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_203	10	TR|0|10|#e31a1c|Saccharimonadales
+YN50_Refined_206	10	EL|0|10|#b2df8a|Acidobacteriales
+YN50_Refined_213	10	HH|0|10|#b2df8a|UBA6077
+YN50_Refined_215	10	TL|0|10|#b2df8a|Gemmatimonadales
+YN50_Refined_218	10	HH|0|10|#33a02c|Xanthomonadales
+YN50_Refined_223	10	EL|0|10|#b2df8a|Acidobacteriales
+YN50_Refined_224	10	RE|0|10|#33a02c|Burkholderiales
+YN50_Refined_23	10	EL|0|10|#1f78b4|Acidimicrobiales
+YN50_Refined_230	10	EL|0|10|#1f78b4|Acidimicrobiales
+YN50_Refined_237	10	RE|0|10|#fb9a99|Caulobacterales
+YN50_Refined_238	10	TR|0|10|#e31a1c|Saccharimonadales
+YN50_Refined_239	10	EL|0|10|#fb9a99|Actinomycetales
+YN50_Refined_24	10	RE|0|10|#1f78b4|Baltobacterales
+YN50_Refined_243	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_244	10	RE|0|10|#a6cee3|ATCC43930
+YN50_Refined_246	10	EL|0|10|#33a02c|Acidothermales
+YN50_Refined_25	10	DI|0|10|#33a02c|Steroidobacterales
+YN50_Refined_256	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_26	10	TR|0|10|#b2df8a|Pirellulales
+YN50_Refined_263	10	RE|0|10|#e31a1c|Chitinophagales
+YN50_Refined_266	10	HH|0|10|#33a02c|Xanthomonadales
+YN50_Refined_268	10	RE|0|10|#1f78b4|Baltobacterales
+YN50_Refined_271	10	EL|0|10|#b2df8a|Acidobacteriales
+YN50_Refined_272	10	EL|0|10|#b2df8a|Acidobacteriales
+YN50_Refined_280	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_285	10	TR|0|10|#33a02c|Propionibacteriales
+YN50_Refined_29	10	HH|0|10|#33a02c|Xanthomonadales
+YN50_Refined_291	10	RE|0|10|#33a02c|Burkholderiales
+YN50_Refined_296	10	RE|0|10|#1f78b4|Baltobacterales
+YN50_Refined_304	10	RE|0|10|#e31a1c|Chitinophagales
+YN50_Refined_306	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_309	10	EL|0|10|#a6cee3|Acetobacterales
+YN50_Refined_313	10	EL|0|10|#fb9a99|Actinomycetales
+YN50_Refined_35	10	EL|0|10|#a6cee3|Acetobacterales
+YN50_Refined_39	10	EL|0|10|#1f78b4|Acidimicrobiales
+YN50_Refined_42	10	EL|0|10|#b2df8a|Acidobacteriales
+YN50_Refined_62	10	EL|0|10|#e31a1c|Armatimonadales
+YN50_Refined_75	10	HH|0|10|#1f78b4|UBA4664
+YN50_Refined_76	10	EL|0|10|#1f78b4|Acidimicrobiales
+YN50_Refined_77	10	DI|0|10|#fb9a99|Streptomycetales
+YN50_Refined_87	10	TL|0|10|#e31a1c|Mycobacteriales
+YN50_Refined_88	10	EL|0|10|#b2df8a|Acidobacteriales

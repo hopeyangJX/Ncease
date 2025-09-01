@@ -1,0 +1,126 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+BORDER_WIDTH	0.5
+COLOR	#bebada
+DATASET_LABEL	Phylum
+LEGEND_COLORS	#a6cee3	#1f78b4	#b2df8a	#33a02c	#fb9a99	#e31a1c	#fdbf6f	#ff7f00	#cab2d6	#6a3d9a	#ffff99	#b15928
+LEGEND_LABELS	Acidobacteriota	Actinobacteriota	Armatimonadota	Bacteroidota	Chloroflexota	Cyanobacteria	Eremiobacterota	Gemmatimonadota	Patescibacteria	Planctomycetota	Proteobacteria	Verrucomicrobiota
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1	1	1	1
+LEGEND_TITLE	Phylum
+MARGIN	5
+STRIP_WIDTH	25
+DATA
+NN05_Refined_41	#1f78b4	Actinobacteriota
+NN15_Refined_38	#ffff99	Proteobacteria
+NN15_Refined_59	#a6cee3	Acidobacteriota
+NN15_Refined_75	#fdbf6f	Eremiobacterota
+NN15_Refined_88	#1f78b4	Actinobacteriota
+NN20_Refined_49	#a6cee3	Acidobacteriota
+NN20_Refined_51	#1f78b4	Actinobacteriota
+NN20_Refined_90	#1f78b4	Actinobacteriota
+NN50_Refined_11	#1f78b4	Actinobacteriota
+NN50_Refined_12	#ffff99	Proteobacteria
+NN50_Refined_132	#fdbf6f	Eremiobacterota
+NN50_Refined_14	#33a02c	Bacteroidota
+NN50_Refined_142	#ffff99	Proteobacteria
+NN50_Refined_149	#b15928	Verrucomicrobiota
+NN50_Refined_150	#1f78b4	Actinobacteriota
+NN50_Refined_170	#ffff99	Proteobacteria
+NN50_Refined_175	#1f78b4	Actinobacteriota
+NN50_Refined_182	#fdbf6f	Eremiobacterota
+NN50_Refined_195	#1f78b4	Actinobacteriota
+NN50_Refined_20	#1f78b4	Actinobacteriota
+NN50_Refined_201	#ffff99	Proteobacteria
+NN50_Refined_206	#1f78b4	Actinobacteriota
+NN50_Refined_21	#cab2d6	Patescibacteria
+NN50_Refined_211	#b15928	Verrucomicrobiota
+NN50_Refined_212	#ffff99	Proteobacteria
+NN50_Refined_226	#cab2d6	Patescibacteria
+NN50_Refined_229	#1f78b4	Actinobacteriota
+NN50_Refined_231	#1f78b4	Actinobacteriota
+NN50_Refined_237	#1f78b4	Actinobacteriota
+NN50_Refined_244	#e31a1c	Cyanobacteria
+NN50_Refined_26	#1f78b4	Actinobacteriota
+NN50_Refined_32	#1f78b4	Actinobacteriota
+NN50_Refined_37	#cab2d6	Patescibacteria
+NN50_Refined_51	#6a3d9a	Planctomycetota
+NN50_Refined_62	#1f78b4	Actinobacteriota
+NN50_Refined_68	#1f78b4	Actinobacteriota
+NN50_Refined_73	#1f78b4	Actinobacteriota
+NN50_Refined_8	#1f78b4	Actinobacteriota
+NN50_Refined_95	#ffff99	Proteobacteria
+NN50_Refined_99	#ffff99	Proteobacteria
+YN00_Refined_153	#6a3d9a	Planctomycetota
+YN10_Refined_109	#fdbf6f	Eremiobacterota
+YN10_Refined_22	#ffff99	Proteobacteria
+YN15_Refined_23	#1f78b4	Actinobacteriota
+YN15_Refined_82	#1f78b4	Actinobacteriota
+YN20_Refined_101	#1f78b4	Actinobacteriota
+YN20_Refined_103	#1f78b4	Actinobacteriota
+YN20_Refined_11	#ffff99	Proteobacteria
+YN20_Refined_18	#1f78b4	Actinobacteriota
+YN50_Refined_112	#1f78b4	Actinobacteriota
+YN50_Refined_114	#1f78b4	Actinobacteriota
+YN50_Refined_129	#ffff99	Proteobacteria
+YN50_Refined_134	#1f78b4	Actinobacteriota
+YN50_Refined_136	#cab2d6	Patescibacteria
+YN50_Refined_137	#a6cee3	Acidobacteriota
+YN50_Refined_139	#ffff99	Proteobacteria
+YN50_Refined_141	#ffff99	Proteobacteria
+YN50_Refined_142	#1f78b4	Actinobacteriota
+YN50_Refined_145	#1f78b4	Actinobacteriota
+YN50_Refined_147	#cab2d6	Patescibacteria
+YN50_Refined_152	#1f78b4	Actinobacteriota
+YN50_Refined_153	#1f78b4	Actinobacteriota
+YN50_Refined_154	#fb9a99	Chloroflexota
+YN50_Refined_156	#1f78b4	Actinobacteriota
+YN50_Refined_164	#a6cee3	Acidobacteriota
+YN50_Refined_168	#1f78b4	Actinobacteriota
+YN50_Refined_169	#a6cee3	Acidobacteriota
+YN50_Refined_17	#1f78b4	Actinobacteriota
+YN50_Refined_181	#ffff99	Proteobacteria
+YN50_Refined_187	#1f78b4	Actinobacteriota
+YN50_Refined_189	#1f78b4	Actinobacteriota
+YN50_Refined_201	#1f78b4	Actinobacteriota
+YN50_Refined_203	#cab2d6	Patescibacteria
+YN50_Refined_206	#a6cee3	Acidobacteriota
+YN50_Refined_213	#fb9a99	Chloroflexota
+YN50_Refined_215	#ff7f00	Gemmatimonadota
+YN50_Refined_218	#ffff99	Proteobacteria
+YN50_Refined_223	#a6cee3	Acidobacteriota
+YN50_Refined_224	#ffff99	Proteobacteria
+YN50_Refined_23	#1f78b4	Actinobacteriota
+YN50_Refined_230	#1f78b4	Actinobacteriota
+YN50_Refined_237	#ffff99	Proteobacteria
+YN50_Refined_238	#cab2d6	Patescibacteria
+YN50_Refined_239	#1f78b4	Actinobacteriota
+YN50_Refined_24	#fdbf6f	Eremiobacterota
+YN50_Refined_243	#1f78b4	Actinobacteriota
+YN50_Refined_244	#ffff99	Proteobacteria
+YN50_Refined_246	#1f78b4	Actinobacteriota
+YN50_Refined_25	#ffff99	Proteobacteria
+YN50_Refined_256	#1f78b4	Actinobacteriota
+YN50_Refined_26	#6a3d9a	Planctomycetota
+YN50_Refined_263	#33a02c	Bacteroidota
+YN50_Refined_266	#ffff99	Proteobacteria
+YN50_Refined_268	#fdbf6f	Eremiobacterota
+YN50_Refined_271	#a6cee3	Acidobacteriota
+YN50_Refined_272	#a6cee3	Acidobacteriota
+YN50_Refined_280	#1f78b4	Actinobacteriota
+YN50_Refined_285	#1f78b4	Actinobacteriota
+YN50_Refined_29	#ffff99	Proteobacteria
+YN50_Refined_291	#ffff99	Proteobacteria
+YN50_Refined_296	#fdbf6f	Eremiobacterota
+YN50_Refined_304	#33a02c	Bacteroidota
+YN50_Refined_306	#1f78b4	Actinobacteriota
+YN50_Refined_309	#ffff99	Proteobacteria
+YN50_Refined_313	#1f78b4	Actinobacteriota
+YN50_Refined_35	#ffff99	Proteobacteria
+YN50_Refined_39	#1f78b4	Actinobacteriota
+YN50_Refined_42	#a6cee3	Acidobacteriota
+YN50_Refined_62	#b2df8a	Armatimonadota
+YN50_Refined_75	#cab2d6	Patescibacteria
+YN50_Refined_76	#1f78b4	Actinobacteriota
+YN50_Refined_77	#1f78b4	Actinobacteriota
+YN50_Refined_87	#1f78b4	Actinobacteriota
+YN50_Refined_88	#a6cee3	Acidobacteriota
